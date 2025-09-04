@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "1009699836950",
+    "project_id": "app-with-ai-24e0b",
+    "storage_bucket": "app-with-ai-24e0b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1009699836950:android:74ecb49698a129c1001137",
+        "android_client_info": {
+          "package_name": "com.example.ai_chat"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDCAOTzdnZJ5DMhj-OG_RrrCiw4yfuOS_I"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1009699836950:android:4a4aa4f90401bc69001137",
+        "android_client_info": {
+          "package_name": "com.example.firstaiapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDCAOTzdnZJ5DMhj-OG_RrrCiw4yfuOS_I"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
