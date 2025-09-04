@@ -70,7 +70,7 @@ class MainActivity : ComponentActivity() {
         .build()
 
     // Store API key securely - consider using BuildConfig or encrypted storage
-    private val apiKey = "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"
+    private val apiKey = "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"
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
